@@ -34,8 +34,4 @@
 	<None Include="../../lib/win-x64/EDSDK.dll" PackagePath="runtimes/win-x64/native" Pack="True" Condition="Exists('../../lib/win-x64/EDSDK.dll')" />
   </ItemGroup>
 
-  <ItemGroup>
-	<PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.200" PrivateAssets="All" />
-  </ItemGroup>
-
 </Project>
