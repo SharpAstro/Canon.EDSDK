@@ -34,14 +34,7 @@ jobs:
         path: '**/*.nupkg'
         retention-days: 5
 
-  # publish:
-  #   runs-on: ubuntu-latest
-  #   needs: build
-  #
-  #   steps:
-  #   - name: Download NuGet packages
-  #     uses: actions/download-artifact@v8
-  #     with:
-  #       name: nuget-packages
-  #   - name: Push NuGet package
-  #     run: dotnet nuget push **/*.nupkg -s nuget.org -k ${{ secrets.NUGET_API_KEY }}
+  # No publish job: the Canon.EDSDK id on nuget.org is Canon's own package (.github's
+  # docs/dotnet-ci-pattern.md, "Known package-id collisions"). One added here publishes the way the
+  # rest of the org does, through trusted publishing (SharpAstro/.github#22, Lzip.Lib's dotnet.yml is
+  # the reference), and needs a nuget.org policy for this repo and an id this org owns first.
