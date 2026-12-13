@@ -7,7 +7,10 @@
 	<PackageLicenseFile>license.txt</PackageLicenseFile>
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	<DebugType>embedded</DebugType>
-	<PackageId>Canon.EDSDK</PackageId>
+	<!-- The package id carries the org prefix (SharpAstro/.github#20). The bare Canon.EDSDK id on
+	     nuget.org is Canon's own package, so nothing was ever published under it from here.
+	     The assembly, the csproj and the namespace keep their names. -->
+	<PackageId>SharpAstro.Canon.EDSDK</PackageId>
 	<PackageTags>Astronomy,Canon,EDSDK,DSLR</PackageTags>
 	<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 	<IsAotCompatible>true</IsAotCompatible>
